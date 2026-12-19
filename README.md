@@ -12,8 +12,8 @@ We tested an open quanstum system with dephasing (or else monitoring), which has
 
 | File or directory | Purpose |
 | --- | --- |
-| [01_Walkthrough.md](01_Walkthrough.md) | Introduces the monitored chain, derives the kinetic description and compares variance and charge correlations for nine target exponents. |
-| [02_Derivations.md](02_Derivations.md) | Gives the lattice propagator, its small-wave-number expansion, the fractional diffusion comparison and the fitting criterion. |
+| [01_Walkthrough.pdf](01_Walkthrough.pdf) | Introduces the monitored chain, derives the kinetic description and compares variance and charge correlations for nine target exponents. |
+| [02_Derivations.pdf](02_Derivations.pdf) | Gives the lattice propagator, its small-wave-number expansion, the fractional diffusion comparison and the fitting criterion. |
 | [03_Numerical_guide.md](03_Numerical_guide.md) | Explains installation, the numerical method, output files and checks against the analytical variance. |
 | [figures/](figures/) | Contains the transport regimes in Fig. 1, the variance fits and the spin-resolved and rescaled density profiles. |
 | [simulate_z_sweep.py](numerics/simulate_z_sweep.py) | Selects the dephasing ratio for each target exponent and computes the density propagators and connected correlations. |

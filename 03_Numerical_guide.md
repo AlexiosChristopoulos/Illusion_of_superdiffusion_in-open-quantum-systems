@@ -1,6 +1,6 @@
 # Numerical guide | From a localized particle to a transport exponent
 
-[Main article](01_Walkthrough.md) · [Derivations](02_Derivations.md) · [Commented solver](numerics/simulate_z_sweep.py)
+[Main article](01_Walkthrough.pdf) · [Derivations](02_Derivations.pdf) · [Commented solver](numerics/simulate_z_sweep.py)
 
 The experiment starts with one particle at the origin and equal probabilities for its two spin states. We ask whether its width and central density give the same dynamical exponent. Start with the example below. It reproduces the example in Figs. 1–4 before moving to the nine-panel comparison.
 
